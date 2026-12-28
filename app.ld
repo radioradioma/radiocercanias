@@ -24,7 +24,7 @@ SECTIONS {
 
     __app_end = .;
     ASSERT(__app_end <= APP_VMA + APP_LENGTH,
-           "Tone Filter overlay app overflows the 4 KiB overlay")
+           "Radiocercanias overlay app overflows the 4 KiB overlay")
 
     /DISCARD/ : { *(.ARM.exidx*) *(.ARM.extab*) *(.eh_frame*) *(.comment) *(.note.*) }
 }
