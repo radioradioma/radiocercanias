@@ -1,5 +1,5 @@
 /*
- * Cercanias Tone Filter - overlay app (Apache-2.0).
+ * Radiocercanias - overlay app (Apache-2.0).
  * Mutes the speaker while the only received audio is a tone between 2270 and
  * 2320 Hz. Speech or other audio on top of the tone leaves the speaker open.
  * Sweeps 447-449 MHz in 12.5 kHz steps and locks on the strongest signal (FM).
