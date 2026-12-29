@@ -128,13 +128,13 @@ static void draw(void)
 
     A->display_clear();
     A->status_clear();
-    A->print_tiny("TONE FILTER", 2, 0, true, true);
+    A->print_tiny("RADIOCERCANIAS", 2, 0, true, true);
     A->draw_battery();
 
     if (g.locked)
         A->draw_frequency(F_START + F_STEP * (uint32_t)g.ch, 16, 0);
     else
-        A->print_bold("SCANNING 447-449", 0, 127, 0);
+        A->print_bold("SCAN 447-449", 0, 127, 0);
     A->print_normal(!g.locked ? "searching..." : g.present ? "* TONE ONLY *" : "listening", 0, 127, 2);
     A->print_normal(g.bypass ? "BYPASS" : g.open ? "speaker ON" : "speaker muted", 0, 127, 3);
 
